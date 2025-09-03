@@ -1,0 +1,20 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "XXX",
+        "X#X",
+        "XXX"
+    ],
+    "key": {
+        "#": {
+            "item": "minecraft:bucket"
+        },
+        "X": {
+            "item": "xpcrystals:soul_compound"
+        }
+    },
+    "result": {
+        "item": "xpcrystals:soul_bucket",
+        "count": 1
+    }
+}

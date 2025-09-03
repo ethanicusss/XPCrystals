@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "xpcrystals",
+  "version": "${version}",
+
+  "name": "XP Crystals",
+  "description": "Adds XP crystals to a dimension of your choosing!",
+  "authors": [
+    "ethanicuss"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+
+  "license": "CC0-1.0",
+  "icon": "assets/XPCrystals/icon.png",
+
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.fabricmc.xpcrystals.XPCrystals"
+    ],
+    "client": [
+      "net.fabricmc.xpcrystals.XPCrystalsClient"
+    ]
+  },
+  "mixins": [
+    "xpcrystals.mixins.json"
+  ],
+
+  "depends": {
+    "fabricloader": ">=0.13.3",
+    "fabric": "*",
+    "minecraft": "~1.18.2",
+    "java": ">=17"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}

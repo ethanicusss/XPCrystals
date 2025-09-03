@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "##",
+        "##"
+    ],
+    "key": {
+        "#": {
+            "item": "xpcrystals:xp_crystal"
+        }
+    },
+    "result": {
+        "item": "xpcrystals:xp_crystal_block",
+        "count": 1
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        " X ",
+        "X#X",
+        " X "
+    ],
+    "key": {
+        "#": {
+            "item": "minecraft:glass_bottle"
+        },
+        "X": {
+            "item": "xpcrystals:xp_crystal_block"
+        }
+    },
+    "result": {
+        "item": "xpcrystals:xp_boost_potion",
+        "count": 1
+    }
+}

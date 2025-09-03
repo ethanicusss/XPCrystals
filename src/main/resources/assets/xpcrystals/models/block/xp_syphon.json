@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "xpcrystals:block/xp_syphon_top",
+    "side": "xpcrystals:block/xp_syphon_side"
+  }
+}

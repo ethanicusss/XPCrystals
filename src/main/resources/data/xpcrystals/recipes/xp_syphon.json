@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "#P#",
+        "XXX",
+        "#P#"
+    ],
+    "key": {
+        "#": {
+            "item": "minecraft:purpur_block"
+        },
+        "P": {
+            "item": "minecraft:purpur_pillar"
+        },
+        "X": {
+            "item": "xpcrystals:xp_crystal_block"
+        }
+    },
+    "result": {
+        "item": "xpcrystals:xp_syphon",
+        "count": 1
+    }
+}

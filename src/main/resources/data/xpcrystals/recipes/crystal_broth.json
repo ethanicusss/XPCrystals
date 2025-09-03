@@ -1,0 +1,19 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "X",
+        "#"
+    ],
+    "key": {
+        "#": {
+            "item": "minecraft:bowl"
+        },
+        "X": {
+            "item": "xpcrystals:xp_crystal_block"
+        }
+    },
+    "result": {
+        "item": "xpcrystals:crystal_broth",
+        "count": 1
+    }
+}

@@ -1,0 +1,6 @@
+{
+	"parent": "block/cube_all",
+	"textures": {
+		"all": "xpcrystals:block/xp_crystal_block"
+	}
+}

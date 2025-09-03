@@ -1,0 +1,7 @@
+{
+	"parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "xpcrystals:block/budding_xp_crystal_top",
+    "side": "xpcrystals:block/budding_xp_crystal_entrance"
+  }
+}

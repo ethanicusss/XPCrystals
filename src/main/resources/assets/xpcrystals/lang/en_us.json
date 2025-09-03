@@ -1,0 +1,17 @@
+{
+	"block.xpcrystals.budding_xp_crystal": "Budding XP Crystal",
+	"block.xpcrystals.xp_crystal_block": "XP Crystal Block",
+	"block.xpcrystals.xp_crystal_cluster": "XP Crystal Cluster",
+	"block.xpcrystals.xp_crystal_med": "XP Crystal Medium Bud",
+	"block.xpcrystals.xp_crystal_small": "XP Crystal Small Bud",
+	"block.xpcrystals.xp_syphon": "XP Syphon",
+	"block.xpcrystals.soul": "Liquid Soul",
+	"item.xpcrystals.xp_crystal": "XP Crystal",
+	"item.xpcrystals.soul_compound": "Soul Clump",
+	"item.xpcrystals.crystal_broth": "Crystal Broth",
+	"item.xpcrystals.sticky_crystal_pudding": "Sticky Crystal Pudding",
+	"item.xpcrystals.soul_bucket": "Liquid Soul Bucket",
+	"item.xpcrystals.xp_boost_potion": "Focus Potion",
+	"fluid.xpcrystals.soul": "Liquid Soul",
+	"effect.xpcrystals.xp_boost": "Focus"
+}

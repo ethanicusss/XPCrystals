@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "xpcrystals:budding_xp_crystal",
+    "xpcrystals:xp_crystal_block",
+    "xpcrystals:xp_crystal_cluster",
+    "xpcrystals:xp_crystal_med",
+    "xpcrystals:xp_crystal_small"
+  ]
+}

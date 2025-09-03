@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "xpcrystals:block/xp_crystal_med",
+      "x": 180
+    },
+    "facing=up": {
+      "model": "xpcrystals:block/xp_crystal_med"
+    }
+  }
+}

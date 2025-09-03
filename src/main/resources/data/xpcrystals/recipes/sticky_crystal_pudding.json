@@ -1,0 +1,25 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "XSX",
+        "WMW"
+    ],
+    "key": {
+        "S": {
+            "item": "minecraft:sugar"
+        },
+				"W": {
+            "item": "minecraft:wheat"
+        },
+				"M": {
+            "item": "minecraft:milk_bucket"
+        },
+        "X": {
+            "item": "xpcrystals:xp_crystal_block"
+        }
+    },
+    "result": {
+        "item": "xpcrystals:sticky_crystal_pudding",
+        "count": 1
+    }
+}
